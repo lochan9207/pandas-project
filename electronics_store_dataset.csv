@@ -1,0 +1,301 @@
+order_id,customer_name,gender,age,city,product,brand,unit_price,quantity,total_amount,warranty_months,payment_method,order_date,rating,returned,channel
+EL2001,Isha Gowda,Female,44, Delhi ,Camera,Sony,83299,2,166598,0,Credit Card,29-08-2025,3,Yes,Online
+EL2002,Vihaan Reddy,Male,19,NULL,Power Bank,Lenovo,2999,1,2999,0,UPI,26-09-2025,5,Yes,Online
+EL2003,Kavya Iyer,Female,58,Delhi,Smartwatch,Sony,11399,2,22798,6,UPI,05-02-2025,3,No,In-Store
+EL2004,Anjali Kumar,F,55,Jaipur,Headphones,Xiaomi,18199,1,18199,24,Net Banking,01-07-2026,3,No,In-Store
+EL2005,Suresh Patel,Male,27,,Camera,Samsung,69099,2,,0,Net Banking,20-05-2025,3,NULL,In-Store
+EL2006,Isha Kumar ,Female,69,Hyderabad,Tablet,OnePlus,10599,2,21198,6,UPI,16-07-2026,3,Yes,In-Store
+EL2007,Pooja Iyer,Female,32,Hyderabad,Headphones,Apple,13299,2,26598,24,Credit Card,14-06-2026,5,No,In-Store
+EL2008,Pooja Iyer,Female,36,Mumbai,Laptop,Xiaomi,53999,1,53999,24,Debit Card,30-09-2026,4,Yes,
+EL2009,Vikram Sharma,Male,35,Delhi,Headphones,Xiaomi,3899,2,7798,0,Credit Card,03-04-2025,2,Yes,In-Store
+EL2010,Kavya Shetty,Female,62,Bengaluru,Power Bank,Boat,2299,2,4598,0,Credit Card,27-02-2025,3,No,Online
+EL2011,Rohan Verma,Male,25,Chennai,Tablet,JBL ,35099,1,35099,24,Credit Card,04-02-2025,2,No,Online
+EL2012,Suresh Singh,M,58,Bengaluru,Tablet,Lenovo,31199,1,31199,0,Debit Card,08-05-2026,3,Yes,In-Store
+EL2013,Vihaan Iyer,M,28,Hyderabad,Speaker,OnePlus,6199,1,6199,0,Cash,06-09-2025,1,Yes,In-Store
+EL2014,Rahul Shetty,M,49,Mumbai,Laptop,OnePlus,62599,1,62599,12,UPI,03-03-2025,3,Yes,Online
+EL2015,Rahul Rao,Male,30,Bengaluru,Camera,JBL,72599,3,217797,12,Credit Card,14-09-2025,1,No,In-Store
+EL2016,Divya Das,F,38,Mysuru,Headphones,HP,18399,2,36798,6,UPI,28-06-2026,2,No,In-Store
+EL2017,Meera Sharma,F,29,Bengaluru,Monitor,OnePlus,$20499,3,61497,12,Net Banking,02-09-2025,3,Yes,In-Store
+EL2018,Isha Rao,F,44,Pune,Headphones,Apple,9799,2,19598,0,Net Banking,10-03-2025,1,Yes,Online
+EL2019,Vihaan Kumar,M,54,Kolkata,Smartwatch,Xiaomi,5299,N/A,5299,12,UPI,11-01-2026,2,Yes,Online
+EL2020,Aditya Kumar,Male,21,Pune,Laptop,Lenovo,91399,3,274197,24,Debit Card,01-03-2025,5,No,Online
+EL2021,Ananya Iyer,F,64,Chennai,Monitor,Lenovo,11199,1,11199,24,Credit Card,07-17-2025,5,yes,Online
+EL2022,Lakshmi Reddy,Female,47,Kolkata,Keyboard,Apple,3399,3,10197,6,Credit Card,07-18-2026,4,No,Online
+EL2023,Nisha Gupta,F,41,NULL,Camera,JBL,87099,2,174198,12,Net Banking,04-09-2025,5,Yes,In-Store
+EL2024,Neha Kumar,Female,64,Bengaluru,Power Bank,HP,2399,1,2399,0,Net Banking,19-05-2025,3,Yes,In-Store
+EL2025,Deepak Gupta,Male,50,Kochi,Smartphone,OnePlus,$45199,3,135597,6,UPI,08-02-2025,4,No,Online
+EL2026,Nisha Das,F,69,Hyderabad,Smartwatch,Apple,9699,2,19398,24,Net Banking,11-08-2025,1,No,In store
+EL2027,Nikhil Menon,Male,69,Jaipur,Tablet,JBL,12499,3,37497,0,UPI,09-12-2025,3,,In-Store
+EL2028,Deepak Shetty,Male,18,Kolkata,Smartwatch,Samsung,23399,3,70197,12,Net Banking,12-02-2025,3,Yes,In-Store
+EL2029,Arjun Sharma,Male,54,Kochi,Speaker,Apple,8099 dollars,3,24297,6,Cash,24-10-2025,4,Yes,Online
+EL2030,Riya Joshi,Female,34,Mumbai,Smartphone,JBL,80899,2,161798,24,credit card,19-05-2025,4,Yes,In store
+EL2031,Vikram Das,Male,22,Hyderabad,Monitor,JBL,16099,1,16099,12,Net Banking,02-04-2025,1,No,In-Store
+EL2032,Rahul Gupta,Male,67,Hyderabad,Keyboard,Sony,5799,1,5799,12,Net Banking,29-03-2026,5,Yes,
+EL2033,Rohan Menon,Male,23,Mumbai,Camera, Samsung ,35499,3,106497,6,Net Banking,01-06-2025,3,Yes,In-Store
+EL2034,Karan Kumar,Male,31,Kochi,Power Bank,Dell,799 dollars,2,1598,6,Net Banking,20-06-2026,3,No,Online
+EL2035,Amit Das,Male,28,Bengaluru,Monitor,HP,9499,2,18998,6,Net Banking,05-10-2025,1,NO,Online
+EL2036,Swati Gowda,Female,36,Kolkata, Camera ,Dell,,1,29199,24,Net Banking,12-04-2025,3,NO,Online
+EL2037,Anjali Verma,Female,51,Hyderabad,Smartphone,Boat,14299,1,14299,24,Cash,10-06-2025,1,No,In-Store
+EL2038,Divya Rao,Female,34,,,Samsung,14099,3,42297,12,Credit Card,05-06-2025,3,No,Online
+EL2039,Anjali Menon,Female,twenty,Kolkata,Keyboard,Dell,5599,3,16797,6,Cash,16-11-2025,5,No,In-Store
+EL2040,Aditya Nair,Male,69,Chennai,Keyboard,Sony,4899,3,14697,12,Net Banking,19-05-2025,4,Yes,Online
+EL2041,Arjun Gupta,M,44,Kolkata,Headphones,HP,1499,2,2998,24,Debit Card,05-06-2025,2,Yes,Online
+EL2042,Riya Das,F,32,Chennai,Keyboard,Samsung,2299,3,6897,12,UPI,04-05-2026,2,NO,In store
+EL2043,Meera Kumar,Female,32,Bengaluru,Headphones,JBL,5899,1,5899,0,Debit Card,27-02-2026,2,Yes,Online
+EL2044,Shruti Das,F,47,Chennai,Power Bank,JBL,3599,2,7198,24,UPI,15-09-2026,4,No,In-Store
+EL2045,Vikram Reddy,M,33,Kochi,Power Bank,Lenovo,2599,1,2599,24,UPI,26-07-2026,4,Yes,Online
+EL2046,Nisha Patel,Female,45,Hyderabad,Tablet,OnePlus,40299,1,40299,0,Net Banking,26-05-2025,4,No,Online
+EL2047,Arjun Shetty,Male,43,Kolkata,Keyboard,Boat,4899,1,4899,24,UPI,03-07-2025,4,Yes,In-Store
+EL2048,Lakshmi Menon,F,25,Mysuru,Headphones,Boat,4599,1,4599,0,Net Banking,29-01-2026,5,Yes,
+EL2049,Sanjay Nair,Male,27,Delhi,Camera,Sony,89199,3,267597,6,UPI ,06-03-2026,3,No,In-Store
+EL2050,Vihaan Verma,M,57,Hyderabad,Headphones,Samsung,7199,1,7199,24,Cash ,26-05-2026,5,Yes,In-Store
+EL2051,Meera Singh,Female,56,Bengaluru,Power Bank,Dell,1099,3,3297,12,Net Banking,06-10-2026,5,Yes,Online
+EL2052,Aditya Gupta,Male,60,Jaipur,,OnePlus,28099,1,28099,12,Debit Card,31-03-2025,1,Yes,In-Store
+EL2053,Aditya Patel,M,62,Jaipur,Keyboard,OnePlus,5899,3,17697,6,Cash,16-Aug-26,3,Yes,Online
+EL2054,Neha Verma,F,66,Kolkata,Speaker,Lenovo,14299,1,14299,,Debit Card,28-04-2026,2,Yes,In-Store
+EL2055,Anjali Iyer,Female,24,Jaipur ,Smartwatch,Lenovo,22099,1,22099,0,,12-09-2026,3,No,In-Store
+EL2056,Nisha Nair,Female,51,Mysuru,Keyboard,Xiaomi,5099,2,10198,6,Net Banking,27-08-2025,3,Yes, Online 
+EL2057,Swati Shetty,F,69,Jaipur,Laptop,JBL,126699 dollars,1,126699,24,UPI,08-12-2025,3,Yes,Online
+EL2058,Kavya Shetty,F,50,Kochi,Laptop,Boat,70399,2,140798,0,UPI,08-12-2025,3,NULL,Online
+EL2059,Rahul Gowda ,M,69,Bengaluru,Camera,Sony,77799,2,155598,24,Credit Card,05-10-2026,4,No,In-Store
+EL2060,Nisha Joshi,F,54,Pune,Smartphone,Lenovo,77299,2,154598,0,,15-08-2026,3,No,Online
+EL2061,Shruti Sharma,Female,52,Delhi,Camera,OnePlus,64199,3,192597,24,Credit Card,02-09-2026,1,No,In-Store
+EL2062,Pooja Reddy,Female,46,Hyderabad,Power Bank,Dell ,1699,2,3398,12,Credit Card,25-04-2025,3,yes,Online
+EL2063,Anjali Sharma,F,30,Pune,Power Bank,Xiaomi,2799,1,2799,12,Debit Card,27-05-2025,1,Yes,Online
+EL2064,Pooja Joshi,F,37,Bengaluru,Monitor,OnePlus,11799,1,11799,0,Debit Card,24-04-2026,1,Yes,
+EL2065,Swati Verma,Female,30,Hyderabad,Smartwatch ,HP,12599,1,12599,12,Cash,01-05-2025,3,Yes,Online
+EL2066,Nikhil Rao,Male,52,Pune,Monitor ,Lenovo,11399,1,11399,12,Debit Card,25-05-2025,3,Yes,Online
+EL2067,Anjali Kumar,Female,48,Bengaluru,Smartphone,NULL,26099,1,26099,24,UPI,30-03-2025,4,No,Online
+EL2068,Riya Gupta,Female,,Kochi,Tablet,,31799,1,31799,24, Net Banking ,15-05-2025,1,No,Online
+EL2069,Meera Iyer,F,34,Pune,Smartwatch,JBL,6799,3,20397,,Debit Card,29-11-2025,4,No,Online
+EL2070,Rahul Kumar,M,67,Pune,Power Bank,OnePlus,1399,2,2798,6,Net Banking,16-04-2025,4,Yes,In-Store
+EL2071,Sanjay Patel,Male,55,Kolkata,Monitor,Dell,23199,2,46398,6,Net Banking,12-06-2025,4,No,Online
+EL2072,Isha Singh,F,62,Chennai,Keyboard,Sony,$3299,3,9897,0,Net Banking,14-05-2026,1,No,In-Store 
+EL2073,Sneha Patel,Female,24,Jaipur,Speaker,JBL,1999,3,5997,12,Cash,04-03-2025,1,Yes,Online
+EL2074,Sanjay Nair,Male,36,Kolkata,Headphones,OnePlus,15399 dollars,3,46197,24,Credit Card,30-07-2025,3,No,In-Store
+EL2075,Lakshmi Verma,F,18,Jaipur,Camera,Lenovo,26799,3,80397,24,Credit Card,29-10-2025,1,No,
+EL2076,Ananya Gowda,Female,45,Jaipur,Tablet,JBL,12099,1,12099,12,Cash,02-20-2026,4,No,Online
+EL2077,Sneha Iyer,Female,N/A,Delhi,Monitor,HP,20699,2,41398,6,Credit Card,12-01-2025,1,Yes,Online
+EL2078,Swati Singh,Female,59,Kolkata,Headphones,Xiaomi,3299,1,3299,24,Net Banking,04-07-2025,4,No,In-Store
+EL2079,Arjun Singh,Male,49,Chennai ,Keyboard,Lenovo,499,3,1497,12,Cash,14-07-2026,5,No,Online
+EL2080,Lakshmi Gupta,F,62,Mumbai,Laptop,Sony,106099,2,212198,12,,14-06-2026,1,Yes,Online
+EL2081,Aditya Menon,Male,37,Jaipur,Monitor,Samsung,,3,102597,12,Net Banking,12-01-2025,4,No,In store
+EL2082,Pooja Gupta,F,20,Jaipur,Tablet,HP,$28999,1,28999,12,UPI,07-10-2026,4,Yes,Online
+EL2083,Isha Joshi,Female,49, Mumbai ,Keyboard,NULL,699,2,1398,0,Debit Card,16-09-2025,2,No,In-Store
+EL2084,Manoj Reddy,Male,65,Delhi,Keyboard,Xiaomi,1899,3,5697,12,Credit Card,25-09-2025,2,No,Online
+EL2085,Rahul Reddy,Male,66,Kolkata,Headphones ,JBL,5599,2,11198,6,Cash,21-06-2025,2,No,Online
+EL2086,Aarav Nair,Male,37,MYSURU,Power Bank,Lenovo,2399,2,4798,6,Cash,04-02-2026,4,No,Online
+EL2087,Priya Patel,Female,38,Kochi,Power Bank,Samsung,2299,3,6897,0,Net Banking,29-12-2025,4,No,In-Store
+EL2088,Karan Menon,Male,67,Chennai,Keyboard,OnePlus,3699,2,7398,6,Net Banking,12-12-2025,2,No,Online
+EL2089,Aarav Singh,Male,61,Mysuru,Laptop,Boat,98899,1,98899,6,Debit Card,15-09-2025,2,Yes,Online
+EL2090,Nikhil Menon,Male,25,Mumbai,Smartwatch,Apple,21699,3,65097,6,Cash,03-08-2026,2,Yes,Online
+EL2091,Swati Verma,F,35,Kolkata,Laptop,Boat,113799,2,227598,12,Credit Card,17-03-2025,3,Yes,In-Store
+EL2092,Karan Gowda,Male,22,Mysuru,Tablet,Dell,21699,2,43398,24,Credit Card,19-05-2026,1,Yes,In-Store
+EL2093,Kiran Kumar,Male,22,Mumbai,Tablet,OnePlus,16799,1,16799,12,Cash,20-01-2025,4,Yes,Online
+EL2094,Kavya Nair,F,18,Kochi,Camera,Xiaomi,66299,3,198897,24,Cash,18-02-2026,1,Yes, Online 
+EL2095,Ananya Das,F,61,Hyderabad,Monitor,JBL,19799,2,39598,0,UPI,10-01-2026,5,No,Online
+EL2096,Swati Iyer,Female,42,Chennai,Headphones,HP,18699,1,18699,24,UPI,08-10-2026,3,NO,Online
+EL2097,Lakshmi Iyer,Female,19,Jaipur,Headphones,Dell,1699,1,1699,24,Cash,06-03-2025,5,No,In-Store
+EL2098,Priya Sharma,F,68,Bengaluru,Camera,JBL,22399,2,44798,0,credit card,20-06-2026,4,Yes,Online 
+EL2099,Manoj Nair,Male,48,Jaipur,Power Bank,Samsung,3399,1,3399,6,Credit Card,15-01-2025,2,Yes, In-Store 
+EL2100,Suresh Das,Male,70,Mumbai,Headphones,Apple,19899,1,19899,24,Net Banking,23-09-2026,2,Yes,Online
+EL2101,Neha Reddy,Female,38,Chennai,Keyboard,Samsung,4899,1,4899,6,Debit Card,06-03-2025,1,No,Online
+EL2102,Manoj Gupta,M,33, Jaipur ,Monitor,Samsung,13499,2,26998,6,UPI,10-10-2026,5,No,
+EL2103,Ananya Sharma,Female,63,Jaipur,Smartphone,HP,32599,1,32599,24,Cash,10-05-2025,2,Yes,In-Store
+EL2104,Divya Nair,Female,29,Mysuru,Keyboard,OnePlus,799,3,2397,0,Debit Card,23-12-2025,4,Yes,Online
+EL2105,Nikhil Gupta,,47,Chennai,Monitor,HP,24699,1,24699,0,Credit Card,26-04-2025,,No,In-Store
+EL2106,Aarav Menon,Male,45,Hyderabad,Camera,Boat,52399,1,52399,24,UPI,17-04-2025,1,Yes,Online
+EL2107,Anjali Reddy,Female,46,Jaipur,Laptop,OnePlus,60899,3,182697,12,Cash,23-07-2025,3,Yes,Online
+EL2108,Rohan Joshi,Male,32,Mumbai,Speaker,Xiaomi,4099,2,8198,24,UPI,,2,Yes,In-Store
+EL2109,Sneha Kumar,Female,35,Chennai,Smartwatch,Boat,22799,2,45598,6,UPI,06-08-2026,1,No,Online
+EL2110,Meera Singh,Female,36,Jaipur,,Sony,11799,1,11799,6,Net Banking,21-07-2026,2,Yes,In-Store
+EL2111,Shruti Iyer,F,35,Bengaluru,Keyboard,JBL,4299,2,8598,6,Credit Card,02-12-2025,4,Yes,Online
+EL2112,Amit Sharma,M,67,Kochi,Smartphone,Samsung,70699,3,212097,24,Net Banking,08-02-2026,4,Yes,In-Store
+EL2113,Vikram Shetty,M,26,Pune,Smartphone,HP,62299 dollars,1,62299,6,UPI,17-01-2025,4,No,Online
+EL2114,Suresh Kumar,Male,68,Pune,Headphones,Xiaomi,13799,1,13799,0,UPI,30-01-2026,3,Yes,In-Store
+EL2115,Lakshmi Das,F,68,Mumbai,Monitor,OnePlus,26899,1,26899,12,UPI,12-06-2026,3,Yes,Online
+EL2116,Riya Sharma,Female,59,Kochi,Camera, Apple ,63099,1,63099,6,Credit Card,09-12-2025,2,Yes,In-Store
+EL2117,Sanjay Joshi,M,35,Kochi,Smartwatch,JBL,12499,2,24998,12,UPI,06-03-2025,3,No,In-Store
+EL2118,Suresh Joshi,Male,36,Mysuru,Monitor, OnePlus ,30299,3,90897,12,UPI,12-07-2025,4,Yes,Online
+EL2119,Karan Reddy,M,25,Delhi,Laptop,Xiaomi,51599,2,103198,6,Credit Card,18-06-2026,1,No,In-Store
+EL2120,Suresh Gupta,M,59,Bengaluru,Speaker,HP,8099,3,24297,6,UPI,23-01-2025,2,No,In-Store
+EL2121,Meera Das,Female,47,Hyderabad,Monitor,OnePlus,25999,2,51998,6,Debit Card,25-06-2025,3,yes,In-Store
+EL2122,Isha Gowda,Female,36,MYSURU,Smartphone,Sony,28499,2,56998,6,Net Banking,20-10-2025,2,Yes,Online
+EL2123,Aarav Gupta,,34,Pune,Keyboard,Sony,1499,2,2998,6,Net Banking,05-02-2025,3,No,Online
+EL2124,Vikram Patel,Male,49,Delhi,Laptop,Xiaomi,33299,2,66598,12,Credit Card,05-01-2025,5,No,In-Store
+EL2125,Isha Das,Female,46,Pune,Headphones,Apple,19099,3,57297,24,UPI ,23-05-2025,5,Yes,
+EL2126,Suresh Gupta,M,56,Chennai,Laptop,OnePlus,,1,72799,6,Debit Card,20-07-2025,1,Yes,In-Store
+EL2127,Vikram Singh,Male,56,Jaipur,Smartwatch, Lenovo ,18099 dollars,2,36198,0,Debit Card,12-02-2026,2,NO,In-Store
+EL2128,Karan Gupta,Male,53,Mumbai,Camera,Dell,55399,2,110798,24,Cash,03-30-2026,3,Yes,In-Store 
+EL2129, Sneha Gowda ,Female,27,Chennai,Keyboard,HP,5299,1,5299,24,Net Banking,10-12-2025,1,,
+EL2130,Pooja Nair,Female,54,Delhi,Monitor,Dell,23199,3,69597,6,Cash,24-10-2025,5,No,Online
+EL2131,Shruti Das,Female,65,Mysuru,Tablet,Dell,42399,3,127197,0,UPI,07-06-2025,3,No,In-Store
+EL2132,Pooja Nair,Female,33,Bengaluru,Power Bank,Apple,3599,3,10797,12,Cash,10-03-2025,5,No,In-Store
+EL2133,Swati Menon,Female,41,Kochi,Power Bank,OnePlus,3599,1,3599,0,Debit Card,16-06-2025,5,Yes,Online
+EL2134,Rahul Nair,,44,Pune,Smartphone,Samsung,44799,2,89598,12,Debit Card,27-06-2026,1,Yes,Online
+EL2135,Vikram Gupta,Male,61,Pune,Camera,NULL,54499 dollars,2,108998,12,Credit Card,14-01-2025,2,No,In-Store
+EL2136,Neha Verma,,27,Kochi,Headphones ,,3899,1,3899,,Net Banking,21-09-2026,,Yes,In-Store
+EL2137,Vihaan Gowda ,M,40,Hyderabad,Headphones,Boat,1099,2,2198,6,Cash,04-09-2026,5,No,Online
+EL2138,Manoj Gowda,Male,62,Delhi,Laptop,Dell,$59199,1,59199,12,Credit Card,03-08-2025,2,Yes,In-Store
+EL2139,Vihaan Sharma,Male,20,Chennai,Power Bank,Apple,3899,2,7798,0,Net Banking,31-08-2026,1,No,Online
+EL2140,Vihaan Patel,Male,56,Chennai,Smartphone,OnePlus,21699,1,21699,6,Credit Card,,1,Yes,Online
+EL2141,Riya Gupta,F,67,Jaipur,Camera,Dell,36099,3,108297,0,UPI,16-08-2026,1,Yes,Online
+EL2142,Kiran Shetty,Male,24,Chennai,Monitor,Lenovo,8199,3,24597,24,Debit Card,27-08-2026,2,No,
+EL2143,Pooja Singh,F,44,Mumbai,Smartwatch,Boat,18899,1,18899,0,Cash,23-04-2025,5,Yes, In-Store 
+EL2144,Anjali Joshi,Female,49,Mumbai,Smartphone,JBL,19799,2,39598,12,Cash,07-09-2026,3,No,Online
+EL2145,Shruti Singh,Female,61,Pune,Smartwatch,Sony,4299,2,8598,0,Cash,,4,No,Online
+EL2146,Pooja Joshi,Female,28,Mumbai,Keyboard,Boat,,3,3897,6,Debit Card,25-07-2025,5,No,Online
+EL2147,Lakshmi Kumar,Female,55,Hyderabad,Tablet,JBL,56799,3,170397,12,CASH,10-09-2026,4,No,In-Store
+EL2148,Ananya Reddy,F,32,Delhi,Tablet,Samsung,42099,2,84198,0,UPI,11-03-2025,4,Yes,Online
+EL2149,Sneha Patel,Female,66,Mumbai,Keyboard,Lenovo,5599,1,5599,24,Cash,26-07-2025,3,No,In-Store
+EL2150,Isha Gowda,Female,66,Bengaluru,Monitor,JBL,25999,1,25999,0,Cash,06-04-2026,3,No,In-Store
+EL2151,Arjun Rao,M,49,Kolkata,Tablet,Sony,56299,1,56299,12,Cash,15-05-2026,1,No,In-Store
+EL2152,Vikram Sharma,Male,55,Kolkata,Speaker,OnePlus,5199,2,10398,12,Debit Card,25-11-2025,1,Yes,Online
+EL2153,Neha Shetty,Female,39, Kolkata ,Keyboard,Apple,699,3,2097,24,Debit Card,01-01-2026,4,No,Online
+EL2154,Rohan Menon,Male,,Mumbai,Tablet,HP,48899,1,,0,Debit Card,23-06-2025,1,No,Online
+EL2155,Riya Rao,Female,62,Mysuru,Speaker,OnePlus,5199,,5199,0,Debit Card,22-01-2026,5,No,In-Store
+EL2156,Ananya Joshi,F,50,Pune,Smartwatch,Sony,13099,2,26198,12,Debit Card,23-03-2026,2,No,Online
+EL2157,Karan Patel,Male,43,Chennai,Smartphone,OnePlus,47999,3,143997,0,Net Banking,08-04-2025,5,No,In-Store
+EL2158,Pooja Iyer,Female,70,Hyderabad,Camera,Lenovo,25099,3,75297,12,Cash,07-Jul-26,3,Yes,In-Store
+EL2159,Swati Shetty,Female,58,Kochi,Monitor,Sony,13999,1,13999,24,Credit Card,24-04-2026,3,No,Online
+EL2160,Meera Nair,Female,61,Hyderabad,Smartwatch,JBL,6999,3,20997,24,Debit Card,07-03-2025,2,No,In-Store
+EL2161,Karan Menon,,33,Mumbai,Keyboard,Sony,2399,2,4798,6,UPI,09-09-2025,3,No,In store
+EL2162,,Female,35,,Smartphone,Samsung,35499 dollars,1,35499,12,Debit Card,18-07-2026,2,Yes,In-Store
+EL2163,Deepak Verma,M,37,Mumbai,Laptop,JBL,71199,3,213597,12,UPI,11-02-2026,2,Yes,Online
+EL2164,Vikram Menon,M,49,Mumbai,Keyboard,Dell,4799,2,9598,0,Debit Card,04-12-2025,5,No,Online
+EL2165,Arjun Reddy,Male,46,Kolkata,Headphones,HP,7599,2,15198,0,Cash,01-07-2026,3,Yes,In-Store
+EL2166,Swati Iyer,F,48,Pune,Tablet,HP,19499,2,38998,0,Net Banking,05-02-2025,1,Yes,In-Store
+EL2167,Swati Joshi,Female,33,Mysuru,Camera,JBL,$30999,3,92997,0,Cash,19-09-2025,3,Yes,Online
+EL2168,Kiran Kumar,Male,35,Mumbai,Camera,Xiaomi,68299,1,68299,24,Cash,07-12-2025,4,Yes,Online
+EL2169,Rahul Singh,Male,38,Mysuru,Keyboard,Samsung,4899,3,14697,0,Credit Card,08-10-2026,4,Yes,Online
+EL2170,Neha Das,F,33,Kochi,Laptop,Sony,44599,1,44599,24,Debit Card,08-04-2026,4,Yes,In-Store
+EL2171,Isha Patel,Female,41,NULL,Smartwatch,JBL,4799,2,9598,24,Net Banking,18-08-2025,1,Yes,Online
+EL2172,Divya Patel,F,57,Kolkata,Headphones,OnePlus,2199,2,4398,12,Credit Card,02-04-2025,3,Yes,
+EL2173,Isha Verma,F,25,Chennai,Power Bank,Dell,3499,2,6998,6,Debit Card,22-10-2025,4,No,Online
+EL2174,Nikhil Iyer,Male,30,Kolkata,Tablet, Sony ,57699,3,173097,24,Credit Card,30-01-2025,3,No,Online
+EL2175,Rahul Das,M,48,Delhi,Power Bank,Boat,1099,1,1099,24,Credit Card,28-01-2026,4,No,Online
+EL2176,Aarav Gupta,M,56,Jaipur,Smartwatch,Samsung,17499,2,34998,0,Debit Card,,5,No,In-Store
+EL2177,Sneha Verma,F,29,Hyderabad,Monitor,Sony,9399,3,28197,24,Debit Card,25-04-2026,2,Yes,In-Store
+EL2178,Sneha Patel,Female,26,Mysuru,Laptop,HP,71099,1,71099,12,Cash,17-10-2025,3,No,In-Store
+EL2179,Rahul Joshi,Male,53,Mysuru,Power Bank,,3899,1,3899,6,Credit Card,25-02-2025,2,Yes,Online
+EL2180,Manoj Kumar,M,20,Mysuru,Speaker,Boat,2699,2,5398,24,Cash,20-05-2026,1,Yes,Online
+EL2181,Deepak Patel,M,50,Hyderabad,Headphones,OnePlus,6099,3,18297,6,Net Banking,05-01-2025,5,Yes,In-Store
+EL2182,Sanjay Kumar,Male,36,Mumbai,Laptop,JBL,73099,1,73099,12,Net Banking,19-04-2025,3,Yes,Online
+EL2183,Meera Menon,Female,18,Pune,Tablet,Samsung,48999,3,146997,24,Debit Card,06-08-2026,2,Yes,Online
+EL2184,Neha Shetty,F,56,Kolkata,Smartphone,Apple,18299,3,54897,24,Debit Card,02-Jul-25,2,No,
+EL2185,Arjun Singh,Male,66,Delhi,Speaker,Apple,5499,3,16497,12,Cash,19-03-2026,3,Yes,In-Store
+EL2186,Anjali Iyer,F,48,Hyderabad,Power Bank,OnePlus,$2599,2,5198,24,UPI,09-03-2026,3,Yes,In-Store
+EL2187,Aarav Rao,M,32,Delhi,Camera,Xiaomi,75799,3,227397,0,Debit Card,25-04-2026,4,Yes,In-Store
+EL2188,Aditya Verma,Male,45,Hyderabad,Tablet,OnePlus,26299,3,78897,0,Net Banking,20-03-2025,1,Yes,In-Store
+EL2189,Swati Joshi,Female,34,Jaipur,Keyboard,Apple,2499,2,4998,0,UPI,19-04-2026,2,Yes,
+EL2190,Nisha Joshi,Female,64,Mysuru,Tablet,Xiaomi,,3,91797,12,Debit Card,11-07-2025,five,Yes,Online
+EL2191,Shruti Menon,Female,19,Bengaluru,Laptop,JBL,86899,3,260697,0,UPI,25-06-2025,4,No,In-Store
+EL2192,Kavya Das,Female,61,Kolkata ,Keyboard,HP,3399,3,10197,0,Credit Card,19-05-2025,1,Yes,Online
+EL2193,Deepak Sharma,Male,27,Chennai,Smartwatch,JBL,17799,3,53397,6,UPI,05-11-2025,4,Yes,In-Store
+EL2194,Arjun Verma,M,48,Bengaluru,Headphones,Xiaomi,15099,2,30198,6,Credit Card,29-10-2025,5,No,Online
+EL2195,Aditya Gowda,M,65,Jaipur,Speaker,OnePlus,7699,2,15398,12,UPI,15-05-2026,4,No,In-Store
+EL2196, Vikram Sharma ,Male,53,Mumbai,Speaker,HP,10299,2,20598,24,Cash,30-04-2025,4,No,In-Store
+EL2197,Arjun Patel,Male,46,Chennai,Smartwatch,Lenovo,17399,2,34798,6,Net Banking,14-12-2025,5,No,Online
+EL2198,Pooja Gowda ,F,57,Chennai,Camera,HP,76999,1,76999,0,Cash,13-05-2025,2,Yes,Online
+EL2199,Sanjay Singh,Male,31,Kochi,Power Bank,Samsung,1999,1,1999,0,Debit Card,25-09-2025,3,Yes,Online
+EL2200,Sanjay Reddy,Male,57,Chennai,Camera,Apple,71499,1,71499,6,Cash,22-09-2025,3,No,Online
+EL2201,Nisha Nair,Female,24,Bengaluru,Monitor,Xiaomi,27899,3,83697,24,UPI,19-04-2025,5,Yes,Online
+EL2202,Aditya Reddy,Male,64,Hyderabad,Smartwatch,Xiaomi,13899,1,13899,24,UPI,07-06-2025,3,No,Online
+EL2203,Suresh Singh,Male,,Hyderabad,Smartphone,Lenovo,41199,2,82398,6,UPI,30-09-2025,3,No,In-Store
+EL2204,Arjun Shetty,Male,26,Kolkata,Monitor,JBL,21899,1,21899,24,Cash,13-06-2026,3,Yes,In-Store
+EL2205,Manoj Shetty,Male,39,Pune,Monitor,JBL,10299,1,10299,6,Cash,04-03-2025,4,Yes,Online
+EL2206,Aditya Joshi,Male,43,Kochi,Monitor,HP,17699,2,35398,12,Debit Card,09-01-2025,3,Yes,In-Store
+EL2207,Kiran Rao,Male,46,Pune,Keyboard,JBL,5499,3,16497,6,Debit Card,28-03-2025,1,NO,In-Store
+EL2208,Vikram Rao,Male,50,Kochi,Tablet,HP,24099,1,24099,12,Credit Card,24-01-2025,1,No,Online
+EL2209,Lakshmi Singh,Female,21,Pune,Monitor,HP,11699,3,35097,12,UPI ,18-02-2025,1,No,In-Store
+EL2210,Suresh Gupta,Male,63,Kochi,Smartwatch,OnePlus,21099,3,63297,6,Debit Card,03-11-2025,3,Yes,In-Store
+EL2211,Vihaan Gupta,Male,70,Pune,Monitor,Xiaomi,27099,1,27099,0,Credit Card,12-03-2026,4,Yes,Online
+EL2212,Suresh Iyer,Male,61,Kochi,Power Bank,JBL,1099,2,2198,24,Debit Card,22-08-2026,4,No,In-Store
+EL2213,Lakshmi Singh,Female,26,Mysuru,Headphones,Xiaomi,5299,3,15897,6,Net Banking,26-06-2026,1,Yes,In-Store
+EL2214,Vikram Gupta,M,25,Mumbai,Laptop,Boat,108899,2,217798,12,UPI,20-06-2026,2,Yes,In-Store
+EL2215,Kavya Patel,F,27,Jaipur,Power Bank,JBL,899,1,899,0,Debit Card,18-10-2025,2,yes,
+EL2216,Ananya Gowda,Female,54,Hyderabad,Smartphone,OnePlus,63799,2,127598,24,Debit Card,22-01-2026,4,Yes,Online
+EL2217,Isha Kumar,F,38,Mumbai,Power Bank,OnePlus,1399 dollars,3,4197,24,CASH,27-08-2025,4,No,
+EL2218,Lakshmi Patel,Female,19,Jaipur,Laptop,HP,51799,3,155397,0,Net Banking,29-03-2025,2,Yes,Online
+EL2219,Vihaan Menon,M,35,Chennai,Monitor,Dell,13899,1,13899,24,UPI,01-07-2026,NULL,No,In-Store
+EL2220,Shruti Verma,Female,29,Kolkata,Smartphone,Samsung,$53599,2,107198,12,Cash,21-09-2025,1,Yes,Online
+EL2221,Sneha Nair,Female,37,Kolkata,Tablet,Sony,15899,1,15899,0,Net Banking,30-Nov-25,2,Yes,Online
+EL2222,Rahul Nair,M,42,Mumbai,Speaker,Samsung,6199,2,12398,6,Credit Card,04-09-2026,5,Yes,In-Store
+EL2223,Ananya Patel,Female,53,Kolkata,Smartphone,Apple,50799,2,101598,24,UPI,22-02-2026,2,Yes,In-Store
+EL2224,Rohan Shetty,Male,37,Jaipur,Monitor,JBL,29399,1,29399,24,UPI,28-05-2026,2,Yes,In-Store
+EL2225,Sanjay Iyer,Male,46,Bengaluru,Monitor,Samsung,21899,,65697,24,Net Banking,24-10-2025,2,Yes,Online
+EL2226,Kavya Das,Female,40,Chennai,Tablet,OnePlus,54599,2,109198,12,UPI,15-06-2025,5,Yes,In-Store
+EL2227,Deepak Nair,Male,31,Jaipur,Monitor,Lenovo,17199,2,34398,12,NULL,13-10-2026,3,No,In-Store
+EL2228,Neha Iyer,Female,19,Delhi,Power Bank,Samsung,3199,2,6398,24,UPI,10-01-2025,2,No,In-Store
+EL2229,Sanjay Verma,Male,70,Mysuru,Laptop,Apple,100699,1,100699,12,Cash,08-09-2026,3,No,Online
+EL2230,Vihaan Kumar,M,18,Chennai,Camera,Samsung,40299,2,80598,12,Debit Card,16-07-2025,1,No, Online 
+EL2231,Neha Sharma,Female,63,Jaipur,Tablet,Dell,42299,3,126897,0,Credit Card,10-02-2026,1,No,In-Store
+EL2232,Aditya Joshi,Male,56,Jaipur,Keyboard, Sony ,5999,3,17997,0,Net Banking,12-05-2025,1,Yes,In-Store
+EL2233,Kiran Rao,Male,19,Kochi,Tablet,OnePlus,22599,3,67797,12,Net Banking,10-04-2026,1,No,Online
+EL2234,Pooja Gowda,Female,61,Kochi,Speaker,Xiaomi,5299,1,5299,24,Debit Card,14-06-2026,1,Yes,Online
+EL2235,Anjali Kumar,F,,,Camera,Apple,$15699,2,31398,0,Credit Card,10-03-2026,1,Yes,Online
+EL2236,Ananya Menon,F,45,Bengaluru,Laptop,OnePlus,33699,2,67398,12,Debit Card,11-09-2025,1,No,Online
+EL2237,Deepak Gupta,Male,22,Jaipur,Monitor,OnePlus,34099,1,34099,24,UPI,03-10-2026,4,Yes,Online
+EL2238,Amit Gupta,M,69,Mysuru,Laptop,Samsung,46799,1,46799,12,Net Banking,04-10-2026,4,Yes,Online
+EL2239,Karan Gowda,Male,57,Kolkata,Speaker,Dell,7399,1,7399,0,Cash,29-01-2026,4,No,Online
+EL2240, Suresh Rao ,Male,24,Bengaluru,Camera,OnePlus,40299,1,40299,0,Net Banking,18-07-2025,5,Yes,In-Store
+EL2241,Lakshmi Das,F,26,Bengaluru,Power Bank,Samsung,1499,1,1499,6,Debit Card,22-08-2026,4,No,In-Store
+EL2242,Arjun Kumar,Male,36,Pune,Tablet,Samsung,49599,2,99198,6,UPI,01-09-2025,5,Yes,In-Store
+EL2243,Aditya Verma,Male,30,Mysuru,Smartwatch,Xiaomi,4299,2,8598,12, Net Banking ,03-08-2026,3,No,In-Store
+EL2244,Suresh Verma,Male,18,Chennai, Smartphone ,Dell,74099,1,74099,24,Net Banking,07-08-2025,2,No,In-Store
+EL2245,Divya Singh,Female,18,Mumbai,Headphones,Boat,799,2,1598,0,Net Banking,28-04-2025,2,No,In store
+EL2246,Priya Sharma,Female,29,Chennai,Smartwatch,HP,8499,2,16998,6,Debit Card,22-07-2026,2,Yes,
+EL2247,Nisha Reddy,Female,59,Mumbai,Smartphone,Boat,26999,2,53998,6,Debit Card,13-04-2026,2,No,In-Store
+EL2248,Nisha Joshi,Female,26,Chennai,Laptop,Dell,45599,1,45599,24,Debit Card,22-11-2025,5,No,Online
+EL2249,Deepak Rao,Male,33,bengaluru,Tablet ,HP,19799,2,39598,6,Net Banking,22-08-2026,4,Yes,Online
+EL2250,Arjun Rao,Male,66,Kochi,Speaker,Boat,13199,3,39597,24,Net Banking,21-04-2026,2,No,In-Store
+EL2251,Lakshmi Kumar,Female,43,Jaipur,Power Bank,Samsung,1799,3,5397,6,Credit Card,27-07-2025,4,,In-Store
+EL2252,Nisha Singh,Female,34,Kochi,Keyboard,Apple,1699,2,3398,6,UPI,30-10-2025,4,No,Online
+EL2253,Anjali Das,Female,47,Kolkata,Camera,JBL,70899 dollars,2,141798,12,Cash,21-11-2025,3,No,Online
+EL2254,Karan Menon,Male,36,Kochi,Laptop,Lenovo,77099,1,77099,0,Debit Card,22-08-2025,1,Yes,Online
+EL2255,Rahul Iyer,Male,65,Hyderabad,Camera,Dell,47799,2,95598,6,Net Banking,25-09-2025,1,No,In-Store
+EL2256,Pooja Gowda,Female,48,Kochi,Keyboard,Sony,5799 dollars,1,5799,24,Credit Card,21-08-2025,2,No,Online
+EL2257,Lakshmi Gowda,Female,38,Chennai,Power Bank,JBL,2099,1,2099,24,Credit Card,26-03-2026,4,Yes,In-Store
+EL2258,Karan Joshi,Male,40,Pune,Smartphone,Dell,74599,3,223797,24,Cash,18-02-2026,5,No,In store
+EL2259,Kiran Nair,M,58,Jaipur,Headphones,OnePlus,11399,3,34197,24,Cash,29-07-2025,,Yes,In-Store
+EL2260,Rahul Das,Male,23, Delhi ,Power Bank,,3399,2,6798,6,UPI,10-09-2026,4,Yes,Online
+EL2261,Kavya Iyer,Female,51,Mumbai,Smartwatch,Xiaomi,$11599,3,34797,0,Debit Card,15-06-2026,1,Yes,In store
+EL2262,Pooja Nair,Female,44,Mysuru,Laptop,Apple,46999,3,140997,24,Credit Card,14-05-2025,2,No,In-Store
+EL2263,Sneha Das,Female,30,Kochi,Keyboard,Xiaomi,2999,3,8997,12,Credit Card,08-01-2025,2,No,Online
+EL2264,Vikram Gupta,M,47,Jaipur,Keyboard,Samsung,4499,2,8998,0,Debit Card,13-04-2026,3,No,In-Store
+EL2265,Amit Iyer,Male,42,Delhi,Headphones,OnePlus ,14699,2,29398,0,Cash,14-02-2025,2,Yes,In-Store
+EL2266,Swati Verma,F,64,Chennai,Laptop,Xiaomi,121499,3,364497,24,Net Banking,05-05-2025,3,Yes,Online
+EL2267,Pooja Kumar,Female,50,Bengaluru,Headphones,Xiaomi,8799,1,8799,0,UPI,18-04-2026,4,No,In-Store
+EL2268,,Female,26,Pune,Tablet,Xiaomi,17599,3,52797,24,Cash,11-03-2025,1,Yes,In-Store
+EL2269,Shruti Nair,Female,24,Delhi,Headphones,HP,1099,3,3297,0,Net Banking,05-02-2026,2,Yes,Online
+EL2270,Suresh Gupta,Male,20,Kochi,Headphones,Dell,7599,3,22797,24,UPI,13-10-2026,5,Yes,In-Store
+EL2271, Priya Das ,Female,67,Chennai, Smartphone ,Dell,15399,2,,12,Credit Card,24-07-2025,1,Yes,
+EL2272,Rahul Gowda,Male,22,Chennai ,Smartwatch,Apple,24299,3,72897,6,Credit Card,15-02-2025,4,Yes,In store
+EL2273,Nikhil Iyer,M,25,Chennai, Monitor ,Dell,20999,2,41998,0,Debit Card,28-11-2025,2,Yes,In-Store
+EL2274,Amit Iyer,M,60,Hyderabad,Power Bank,OnePlus,1699,1,1699,12,UPI,10-03-2025,2,No,In-Store
+EL2275,Ananya Joshi ,Female,28,Hyderabad,Monitor,Apple,33999,3,101997,12,Cash,17-05-2025,3,Yes,In-Store 
+EL2276,Ananya Gupta,Female,46,Kolkata,,Lenovo,$88799,3,266397,6,Net Banking,25-08-2026,1,Yes,Online
+EL2277,Karan Iyer,Male,57, Mumbai ,Speaker,Samsung,13299,1,13299,6,Debit Card ,26-05-2026,3,Yes,Online
+EL2278,Rohan Verma,M,39,Delhi,Keyboard,HP,4099,3,12297,12,UPI,18-06-2026,4,No,online
+EL2279,Neha Iyer,Female,60,Chennai,Smartwatch,Dell,19699,,19699,24,Net Banking,26-11-2025,2,No,Online
+EL2280,Ananya Iyer,F,26,Mumbai,Smartphone,Sony,27599,two,27599,6,Credit Card,04-06-2026,1,No,In-Store
+EL2281,Rohan Singh,Male,36,Jaipur,Headphones,Xiaomi,8699,2,17398,6,Debit Card,08-05-2026,1,No,In-Store
+EL2282,Meera Singh,Female,45,Delhi, Monitor ,Xiaomi,27999,3,83997,0,Cash,14-03-2026,1,No,Online
+EL2283,Karan Singh,Male,36,Kolkata,Power Bank,Lenovo,1999,2,3998,24,NULL,08-12-2025,2,No,Online
+EL2284,Aarav Sharma ,Male,41,Mysuru,Monitor, JBL ,31999,3,,24,,18-01-2026,4,No,In-Store
+EL2285,Amit Verma,Male,54,Delhi,Smartphone,Dell,25399,2,50798,24,Debit Card,23-12-2025,5,No,In-Store
+EL2286,Nisha Singh,Female,20,Pune,Smartwatch,Samsung,9999,2,19998,6,Debit Card,12-09-2026,4,Yes,In-Store
+EL2287,Aarav Reddy,Male,42,Kolkata,Laptop,OnePlus,114499,3,343497,0,Net Banking,13-07-2025,4,Yes,In-Store
+EL2288,Anjali Rao,F,64,Kolkata,Speaker,Apple,10499,2,20998,0,Net Banking,19-12-2025,NULL,No,Online
+EL2289,Lakshmi Patel,Female,18,,Smartphone,Apple,31099,2,62198,24,Net Banking,03-03-2026,3,No,Online
+EL2290,,Male,50,Mumbai,Smartwatch,Xiaomi,17999,1,17999,6,Credit Card,25-07-2025,1,Yes,Online
+EL2291,Meera Menon,F,28,Mumbai,Keyboard,HP,$1299,3,3897,0,Cash,08-05-2025,3,Yes,
+EL2292,Suresh Kumar,Male,35,Bengaluru,Laptop,OnePlus,31299,1,31299,0,UPI,05-08-2025,5,yes,In-Store
+EL2293,Nisha Kumar,F,56,Kolkata,Power Bank,Boat,3799,2,7598,12, Debit Card ,19-11-2025,2,No,In-Store
+EL2294,Rahul Gowda,M,47,Kolkata,Camera,Sony,28199,1,28199,0,Net Banking,06-05-2025,5,No,Online
+EL2295,Anjali Singh,F,70,Pune,Smartwatch,Samsung,2199,3,6597,12,UPI,30-11-2025,4,Yes,In-Store
+EL2296,Rahul Singh,Male,24,Kolkata,Power Bank,HP,3399,3,10197,6,Credit Card ,17-06-2026,5,Yes,Online
+EL2297,Karan Gowda,Male,46,Mumbai,Monitor,Xiaomi,23299,1,23299,6,credit card,05-08-2025,2,yes,Online
+EL2298,Arjun Verma,Male,32,Hyderabad,Camera,Xiaomi,65299,2,130598,0,Credit Card,02-07-2026,4,Yes,In-Store
+EL2299,,Male,65,Kolkata,Speaker,Lenovo,12599 dollars,3,37797,24,Credit Card,17-08-2025,N/A,Yes,In-Store
+EL2300,Rahul Joshi,Male,25,Jaipur,Keyboard,Boat,1999,3,5997,6,Debit Card,25-01-2026,5,Yes,In store
