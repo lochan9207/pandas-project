@@ -66,7 +66,7 @@ An end-to-end data analysis project using **Python, Pandas, NumPy, Matplotlib an
 1. Clone the repository:
    ```bash
    git clone https://github.com/lochan9207/YOUR-REPO-NAME.git
-   cd YOUR-REPO-NAME
+   cd pandas-project
    ```
 2. Install the libraries:
    ```bash
